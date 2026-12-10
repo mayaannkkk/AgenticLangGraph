@@ -89,6 +89,7 @@ if user_input:
         },
         "run_name": "chat_turn",
     }
+    
 
     # first add the message to message_history
     with st.chat_message('assistant'):
